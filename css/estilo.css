@@ -1,0 +1,89 @@
+@import 'perfil.css';
+@import 'geral.css';
+@import 'destaques.css';
+@import 'video.css';
+
+#logotipo{
+   margin-left: 41%;
+}
+
+ form{
+    width: 330px;
+    height: 400px;
+    margin-top: 1%;
+    margin-left: 42%;
+    text-align:center;
+    align-items: center;
+    border-radius: 15px;
+    color: white;
+    background-color: rgb(131, 131, 131);
+ }
+
+ #login{
+   text-align: left;
+   padding: 40px;
+   font-family: Arial, Helvetica, sans-serif;
+   margin-left: 7%;
+ }
+
+#caixa{
+   padding: 15px;
+   border: none;
+   border-radius: 5px;
+   font-size: 15px;
+   margin-top: 6%;
+ }
+
+ form h3{
+   margin-top: 5%;
+}
+
+form h3 a{
+   color: rgb(220, 233, 238)
+}
+
+.entrar{
+    width: 105px;
+    height: 40px;
+    margin-top: 10%;
+    color: white;
+    font-size: 15px;
+    background-color: rgb(198, 160, 247);
+    border: none;
+    box-shadow: none;
+    border-radius: 10px;
+ }
+ .entrar a{
+   text-decoration: none;
+   color: white;
+}
+
+.entrar:hover{
+   background-color: rgb(151, 121, 190);
+   cursor: pointer;
+}
+
+@media screen and (min-width:0px) and (max-width:500px){
+   #logotipo{
+      margin-left: 12%;
+   }
+   form{
+      width: 250px;
+      margin-left: 25%;
+
+   }
+}
+
+@media screen and (min-width:501px) and (max-width:900px){
+   #logotipo{
+      margin-left: 30%;
+   }
+   form{
+     margin-left: 33%;
+
+   }
+}
+
+
+
+ 

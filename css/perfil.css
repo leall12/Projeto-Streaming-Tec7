@@ -1,0 +1,68 @@
+#logotipo{
+    width: 350px;
+    height: 190px;
+    margin-left: 37%;
+}
+
+.perfil{
+    width: 100%;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background:#1a1d1f;
+}
+
+.perfis{
+    width: 600px;
+    height: 150px;
+    display: inline-flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.per-info h3{
+    color: #fff;
+    font-size: 1em;
+}
+
+.per-info{
+    width: 120px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.per-info:hover{
+    scale:120%;
+}
+
+
+.perf-img{
+    width: 120px;
+    height: 120px;
+    border: 2px solid;
+    border-color:#9E8AD8;
+    border-radius: 100%;
+    overflow: hidden;
+}
+
+@media screen and (min-width:0px) and (max-width:500px){   
+    #logotipo{
+        margin-left: 85px ;
+    }
+
+    .perf-img{
+        width: 100px;
+        height: 100px;
+    }
+    
+    .perfis{
+       width: 450px ; 
+       height: 50px;
+    }
+}
+

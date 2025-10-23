@@ -1,0 +1,177 @@
+label.logo img{
+    width: 150px;
+    height: 65px;
+    margin-top: 4px;
+    margin-left: 10px;
+}
+.navi2{
+    width: 100%;
+    height: 70px;
+    background: #9E8AD8;
+    position: fixed;
+}
+.navi2 ul{
+    float: right;
+    text-decoration: none;
+    list-style: none;
+    margin-right: 30px;
+}
+.navi2 ul li{
+    display: inline-block;
+    line-height: 50px;
+    margin-right: 25px;
+    margin-top: 10px;
+}
+.navi2 ul li a{
+    text-decoration: none;
+    list-style: none;
+    color: #fff;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 13px;
+    text-transform: uppercase;
+    transition: .4s;
+    border-radius: 10px;
+}
+.navi2 ul li a:hover{
+    background: #706299;
+    color: #fff;
+}
+.navi2 ul a img{
+    border-radius: 100%;
+    overflow: hidden;
+    width: 56px;
+    height: 56px;
+    border: 1px solid;
+    border-color: #000;
+    margin-top: 6px;
+}
+#footervideo{
+    width: 100%;
+    height: 300px;
+    font-size: 17px;
+    background-color: rgb(22, 22, 22);
+    color: #fff;
+    line-height: 90px;
+}
+#footervideo img{
+    margin-top: 60px;
+}
+#redesi{
+    margin-left: 10px;
+}
+#historia{
+    width: 100%;
+    height: 600px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+#textohistoria{
+    width: 500px;
+    height: 555px;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+}
+#textohistoria h1{
+    color: #9E8AD8;
+    font-size: 30px;
+    margin-bottom: 30px;
+    margin-left: 1%;
+}
+#textohistoria p{
+    font-size: 17px;
+}
+#imagemhistoria{
+    width: 323px;
+    height: 480px;
+    display: flex;
+    align-items: center;
+    margin-top: 7%;
+    margin-right: 3%;
+    border: 2px solid;
+    border-color: #9E8AD8;
+}
+.videoprevia video{
+    width: 650px;
+    height: 400px;
+    margin-left: 33%;
+    margin-top: 2%;
+}
+#trailer h1{
+    color:#9E8AD8 ;
+    font-size: 40px;
+    margin-top: 10%;
+    margin-left: 47%;
+}
+#dezicone{
+    width: 50px;
+    height: 50px;
+}
+#citexto{
+    margin-top: 20%;
+}
+
+@media screen and (min-width:0px) and (max-width:500px){
+    .navi2{
+        width: 100%;
+        height: 70px;
+        background: #9E8AD8;
+        position: fixed;
+    }
+    #imagemhistoria{
+        height: 45%;
+        margin-top: 40px;
+    }
+    #imgcartaz{
+        width: 180px;
+    }
+    #textohistoria #titulo{
+        margin-top: 42%;
+        font-size: 25px;
+    }
+    #textohistoria p{
+        font-size: 13px;
+        justify-content: center;
+        width: 85%;
+    }
+    
+    .videoprevia video{
+        width: 380px;
+        height: 250px;
+        margin-left: 10%;
+        margin-top: 2%;
+    }
+
+    #trailer h1{
+        color:#9E8AD8 ;
+        font-size: 30px;
+        margin-top: 1%;
+        margin-left: 40%;
+        
+    }
+    #dezicone{
+        width: 30px;
+        height: 30px;
+    }
+    #textohistoria #citexto{
+        color: #9E8AD8;
+        font-size: 25px;
+        margin-bottom: 30px;
+        margin-left: 27%;
+    }
+    #footervideo{
+        width: 100%;
+        height: 300px;
+        font-size: 14px;
+        background-color: rgb(22, 22, 22);
+        color: #fff;
+        line-height: 70px;
+    }
+    #footervideo img{
+        margin-top: 50px;
+    }
+}
